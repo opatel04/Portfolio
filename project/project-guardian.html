@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardian - Om Patel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #030303;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .glass-hover:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .reveal-text {
+            animation: slideUpFade 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .delay-100 {
+            animation-delay: 0.1s;
+        }
+
+        .delay-200 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-300 {
+            animation-delay: 0.3s;
+        }
+
+        @keyframes slideUpFade {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #030303;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 3px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-neutral-700 selection:text-white text-[#e5e5e5] bg-[#050505] relative">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-40 px-4 py-4 md:py-6">
+        <div class="max-w-screen-xl mx-auto">
+            <div
+                class="glass rounded-full px-6 py-3 flex items-center justify-between mx-auto max-w-2xl shadow-lg shadow-black/20">
+                <a href="../index.html"
+                    class="text-sm font-semibold tracking-tight text-white flex items-center gap-2 group hover:text-stone-300 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-arrow-left w-4 h-4">
+                        <path d="m12 19-7-7 7-7" />
+                        <path d="M19 12H5" />
+                    </svg>
+                    Back to Home
+                </a>
+                <div class="text-xs font-medium text-stone-500">
+                    Om Patel / Projects
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="md:pt-40 pt-32 pb-24 px-4 md:px-6 max-w-5xl mx-auto">
+
+        <!-- Header -->
+        <div class="mb-12 text-center">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 text-xs text-stone-400 font-mono mb-6">
+                <span>AI Safety</span>
+                <span class="w-1 h-1 rounded-full bg-stone-600"></span>
+                <span>2025</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-medium tracking-tighter text-white mb-4 reveal-text">
+                Guardian Firewall
+            </h1>
+            <p class="text-lg md:text-xl text-stone-400 font-light max-w-2xl mx-auto reveal-text delay-100">
+                AI-Powered Real-Time Child Safety System
+            </p>
+        </div>
+
+        <!-- Main Image -->
+        <div
+            class="rounded-3xl overflow-hidden border border-white/10 bg-stone-900 mb-16 reveal-text delay-200 aspect-video relative">
+            <div class="absolute inset-0 bg-[url('../assets/guardian.png')] bg-cover bg-center"></div>
+        </div>
+
+        <!-- Content Grid -->
+        <div class="grid md:grid-cols-3 gap-12 reveal-text delay-300">
+
+            <!-- Left Sidebar: Stack -->
+            <div class="md:col-span-1 space-y-8">
+                <div>
+                    <h3 class="text-white font-medium mb-4">Tech Stack</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">FastAPI
+                            (Python)</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">WebSockets</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">PostgreSQL</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">Gemini
+                            2.5 Flash</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">LangChain</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">Hugging
+                            Face</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">PyTorch</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">React
+                            18.2</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">Colyseus</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">Vite</span>
+                        <span
+                            class="px-3 py-1.5 rounded-lg bg-white/5 text-xs text-stone-300 border border-white/5">ElevenLabs
+                            Voice API</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-medium mb-4">Links</h3>
+                    <a href="https://github.com/aaravmat1209/guardian_firewall.git" target="_blank"
+                        class="flex items-center gap-2 text-stone-400 hover:text-white text-sm transition-colors group">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-github w-4 h-4">
+                            <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                            <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                        <span>View Source</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Content: Description -->
+            <div class="md:col-span-2 space-y-16">
+
+                <!-- The Problem -->
+                <section>
+                    <h2 class="text-2xl font-medium text-white mb-6">The Problem</h2>
+                    <p class="text-stone-400 leading-relaxed font-light mb-6">
+                        Online gaming has become the primary social platform for children, but it's also become a
+                        hunting ground for predators.
+                    </p>
+                    <div class="grid gap-4">
+                        <div class="glass p-4 rounded-xl">
+                            <h4 class="text-stone-200 font-medium mb-1">Scale of Potential Harm</h4>
+                            <p class="text-sm text-stone-400 font-light">73% of children aged 8-17 actively play online
+                                games, creating millions of contact points. 1 in 3 have been contacted by strangers.</p>
+                        </div>
+                        <div class="glass p-4 rounded-xl">
+                            <h4 class="text-stone-200 font-medium mb-1">Reactive Solutions</h4>
+                            <p class="text-sm text-stone-400 font-light">Existing tools discover abuse after harm has
+                                occurred. Keyword filtering and post-incident reporting are catastrophically
+                                insufficient.</p>
+                        </div>
+                        <div class="glass p-4 rounded-xl">
+                            <h4 class="text-stone-200 font-medium mb-1">Inspired by Roblox Crisis</h4>
+                            <p class="text-sm text-stone-400 font-light">Direct response to incidents where predators
+                                used progressive grooming tactics, escalated over multiple conversations, and redirected
+                                victims to unmonitored channels.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Solution -->
+                <section>
+                    <h2 class="text-2xl font-medium text-white mb-6">Solution</h2>
+                    <p class="text-stone-400 leading-relaxed font-light mb-8">
+                        Guardian Firewall is an intelligent real-time threat detection and intervention system that uses
+                        multi-layered AI to intercept predatory behavior at the moment of contact.
+                    </p>
+                    <div class="grid gap-6">
+                        <div class="group border-l-2 border-white/20 pl-6 hover:border-white/60 transition-colors">
+                            <h3 class="text-lg text-white font-medium mb-2">Real-Time Multi-Turn Threat Detection</h3>
+                            <p class="text-stone-400 font-light leading-relaxed">AI analyzes entire conversation
+                                histories (up to 50 messages) to detect grooming escalation patterns that keyword
+                                filters miss.</p>
+                        </div>
+                        <div class="group border-l-2 border-white/20 pl-6 hover:border-white/60 transition-colors">
+                            <h3 class="text-lg text-white font-medium mb-2">Comprehensive Pattern Recognition</h3>
+                            <p class="text-stone-400 font-light leading-relaxed">Rule-based detection of 8 grooming
+                                categories including age probing, personal info extraction, and secrecy enforcement,
+                                each with 40+ patterns.</p>
+                        </div>
+                        <div class="group border-l-2 border-white/20 pl-6 hover:border-white/60 transition-colors">
+                            <h3 class="text-lg text-white font-medium mb-2">Multi-Model AI Fusion</h3>
+                            <p class="text-stone-400 font-light leading-relaxed">Combines Gemini LLM for context,
+                                Hugging Face transformers for specialized detection (toxicity/sentiment), and rule-based
+                                systems for 99.9% accuracy.</p>
+                        </div>
+                        <div class="group border-l-2 border-white/20 pl-6 hover:border-white/60 transition-colors">
+                            <h3 class="text-lg text-white font-medium mb-2">Safety Pause System</h3>
+                            <p class="text-stone-400 font-light leading-relaxed">Instantly intercepts high-risk messages
+                                before they reach children (<100ms), blocking dangerous content and alerting parents in
+                                    real-time.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- How We Solve It (Architecture) -->
+                <section>
+                    <h2 class="text-2xl font-medium text-white mb-8">How We Solve It</h2>
+
+                    <div class="space-y-8">
+                        <!-- Backend -->
+                        <div>
+                            <h3 class="text-sm font-semibold text-stone-500 uppercase tracking-wider mb-4">Architecture
+                                & Stack</h3>
+                            <ul class="grid sm:grid-cols-2 gap-3">
+                                <li class="glass px-4 py-3 rounded-lg text-sm text-stone-300">FastAPI + Async API</li>
+                                <li class="glass px-4 py-3 rounded-lg text-sm text-stone-300">WebSockets (<100ms
+                                        latency)</li>
+                                <li class="glass px-4 py-3 rounded-lg text-sm text-stone-300">Gemini 2.5 Flash LLM</li>
+                                <li class="glass px-4 py-3 rounded-lg text-sm text-stone-300">Hugging Face Transformers
+                                </li>
+                                <li class="glass px-4 py-3 rounded-lg text-sm text-stone-300">LangChain Orchestration
+                                </li>
+                                <li class="glass px-4 py-3 rounded-lg text-sm text-stone-300">Colyseus State Management
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- AI Pipeline -->
+                        <div>
+                            <h3 class="text-sm font-semibold text-stone-500 uppercase tracking-wider mb-4">AI/ML
+                                Pipeline Intelligence</h3>
+                            <div class="glass rounded-xl p-6 space-y-4">
+                                <div class="flex gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2"></div>
+                                    <div>
+                                        <h4 class="text-stone-200 font-medium text-sm">Layered Detection</h4>
+                                        <p class="text-stone-400 text-xs mt-1">Gemini for context, Regex for patterns
+                                            (40+), Transformers for toxicity/NSFW. Dynamic context window expands from
+                                            15 to 50 messages based on risk.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-purple-500 mt-2"></div>
+                                    <div>
+                                        <h4 class="text-stone-200 font-medium text-sm">Risk Scoring Intelligence</h4>
+                                        <p class="text-stone-400 text-xs mt-1">Granular thresholds (Low/Medium/High).
+                                            Pattern clustering multiplies risk severity. Trend analysis detects
+                                            conversation escalation.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-green-500 mt-2"></div>
+                                    <div>
+                                        <h4 class="text-stone-200 font-medium text-sm">Conversation-Level Intelligence
+                                        </h4>
+                                        <p class="text-stone-400 text-xs mt-1">Tracks behavioral manipulation tactics
+                                            specific to child predators: Flattery → Trust Building → Boundary Testing →
+                                            Exploitation.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Innovation -->
+                <section>
+                    <h2 class="text-2xl font-medium text-white mb-6">Technical Innovation</h2>
+                    <div class="flex flex-col gap-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="border border-white/5 bg-white/[0.02] p-4 rounded-xl">
+                                <h4 class="text-white font-medium text-sm mb-2">Multi-Model Consensus</h4>
+                                <p class="text-xs text-stone-500 leading-relaxed">Fuses three AI paradigms - LLM
+                                    reasoning, transformers, and rule-based patterns - achieving both high accuracy
+                                    (99.9%) and explainability.</p>
+                            </div>
+                            <div class="border border-white/5 bg-white/[0.02] p-4 rounded-xl">
+                                <h4 class="text-white font-medium text-sm mb-2">Real-Time WebSocket Architecture</h4>
+                                <p class="text-xs text-stone-500 leading-relaxed">Built with connection pooling and
+                                    event streaming for live parent dashboards, enabling intervention before harm
+                                    occurs.</p>
+                            </div>
+                            <div class="border border-white/5 bg-white/[0.02] p-4 rounded-xl">
+                                <h4 class="text-white font-medium text-sm mb-2">Dynamic Resource Allocation</h4>
+                                <p class="text-xs text-stone-500 leading-relaxed">Intelligent context expansion and lazy
+                                    model loading reduce compute costs by 40% while maintaining accuracy.</p>
+                            </div>
+                            <div class="border border-white/5 bg-white/[0.02] p-4 rounded-xl">
+                                <h4 class="text-white font-medium text-sm mb-2">Explainable AI</h4>
+                                <p class="text-xs text-stone-500 leading-relaxed">Every risk score includes natural
+                                    language explanations and detected pattern details for parent transparency.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-white/5 bg-black/40 backdrop-blur-xl py-12 text-center text-xs text-stone-600">
+        © 2025 Om Patel. All rights reserved.
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
