@@ -53,12 +53,6 @@ This template is designed to be easily forked and customized.
     - Duplicate one of the files in `project/` (e.g., `project-fluere.html`) to create a new case study.
 4.  **Resume**: Replace `Om_Paragkumar_Patel.pdf` with your own PDF file and update the link in the hero section.
 
-## 🚀 Deployment
-
-Since this is a static site, you can deploy it for free in seconds:
-
-- **Netlify**: Drag and drop the project folder onto [Netlify Drop](https://app.netlify.com/drop).
-- **GitHub Pages**: Go to your repository Settings > Pages and select the `main` branch.
 
 ## 📄 License
 
